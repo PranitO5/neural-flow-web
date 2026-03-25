@@ -1,0 +1,96 @@
+export const SUBJECTS = {
+  biology: {
+    id: 'biology',
+    label: 'Biology',
+    description: 'Sort cell organelles into Plant, Animal, or shared categories.',
+    termNoun: 'organelles',
+    accent: {
+      primary:    '#306f5c',
+      primaryDim: '#226350',
+      container:  '#a9ead3',
+      glow:       'rgba(48,111,92,0.35)',
+      chipText:   '#155847',
+    },
+    terms: [
+      { id: 1,  term: 'Chloroplast',     answer: 'plant',  hint: 'rgba(169,234,211,0.35)', size: 'lg' },
+      { id: 2,  term: 'Cell Wall',       answer: 'plant',  hint: 'rgba(169,234,211,0.28)', size: 'md' },
+      { id: 3,  term: 'Mitochondria',    answer: 'both',   hint: 'rgba(222,200,255,0.30)', size: 'xl' },
+      { id: 4,  term: 'Nucleus',         answer: 'both',   hint: 'rgba(222,200,255,0.35)', size: 'lg' },
+      { id: 5,  term: 'Ribosome',        answer: 'both',   hint: 'rgba(222,200,255,0.28)', size: 'sm' },
+      { id: 6,  term: 'Centrioles',      answer: 'animal', hint: 'rgba(254,206,209,0.35)', size: 'md' },
+      { id: 7,  term: 'Large Vacuole',   answer: 'plant',  hint: 'rgba(169,234,211,0.40)', size: 'xl' },
+      { id: 8,  term: 'Cytoplasm',       answer: 'both',   hint: 'rgba(222,200,255,0.25)', size: 'lg' },
+      { id: 9,  term: 'Golgi Apparatus', answer: 'both',   hint: 'rgba(222,200,255,0.32)', size: 'lg' },
+      { id: 10, term: 'Lysosome',        answer: 'animal', hint: 'rgba(254,206,209,0.38)', size: 'sm' },
+    ],
+    zones: [
+      { id: 'plant',  label: 'Plant Cell',  chipColor: 'rgba(169,234,211,0.5)', chipText: '#155847' },
+      { id: 'both',   label: 'Both',        chipColor: 'rgba(222,200,255,0.5)', chipText: '#3c2c58' },
+      { id: 'animal', label: 'Animal Cell', chipColor: 'rgba(254,206,209,0.5)', chipText: '#513134' },
+    ],
+  },
+
+  physics: {
+    id: 'physics',
+    label: 'Physics',
+    description: 'Classify physical quantities as scalar, vector, or wave properties.',
+    termNoun: 'quantities',
+    accent: {
+      primary:    '#1e40af',
+      primaryDim: '#1e3a8a',
+      container:  '#bfdbfe',
+      glow:       'rgba(30,64,175,0.35)',
+      chipText:   '#1e3a8a',
+    },
+    terms: [
+      { id: 1,  term: 'Speed',        answer: 'scalar', hint: 'rgba(191,219,254,0.40)', size: 'md' },
+      { id: 2,  term: 'Velocity',     answer: 'vector', hint: 'rgba(222,200,255,0.35)', size: 'md' },
+      { id: 3,  term: 'Frequency',    answer: 'wave',   hint: 'rgba(254,206,209,0.35)', size: 'lg' },
+      { id: 4,  term: 'Mass',         answer: 'scalar', hint: 'rgba(191,219,254,0.35)', size: 'sm' },
+      { id: 5,  term: 'Force',        answer: 'vector', hint: 'rgba(222,200,255,0.30)', size: 'lg' },
+      { id: 6,  term: 'Wavelength',   answer: 'wave',   hint: 'rgba(254,206,209,0.38)', size: 'xl' },
+      { id: 7,  term: 'Temperature',  answer: 'scalar', hint: 'rgba(191,219,254,0.30)', size: 'md' },
+      { id: 8,  term: 'Acceleration', answer: 'vector', hint: 'rgba(222,200,255,0.40)', size: 'xl' },
+      { id: 9,  term: 'Amplitude',    answer: 'wave',   hint: 'rgba(254,206,209,0.30)', size: 'md' },
+      { id: 10, term: 'Momentum',     answer: 'vector', hint: 'rgba(222,200,255,0.28)', size: 'lg' },
+    ],
+    zones: [
+      { id: 'scalar', label: 'Scalar',        chipColor: 'rgba(191,219,254,0.5)', chipText: '#1e3a8a' },
+      { id: 'vector', label: 'Vector',        chipColor: 'rgba(222,200,255,0.5)', chipText: '#3c2c58' },
+      { id: 'wave',   label: 'Wave Property', chipColor: 'rgba(254,206,209,0.5)', chipText: '#513134' },
+    ],
+  },
+
+  chemistry: {
+    id: 'chemistry',
+    label: 'Chemistry',
+    description: 'Identify substances as acids, bases, or neutral compounds.',
+    termNoun: 'substances',
+    accent: {
+      primary:    '#6d28d9',
+      primaryDim: '#5b21b6',
+      container:  '#ede9fe',
+      glow:       'rgba(109,40,217,0.35)',
+      chipText:   '#4c1d95',
+    },
+    terms: [
+      { id: 1,  term: 'Hydrochloric Acid', answer: 'acid',    hint: 'rgba(254,206,209,0.40)', size: 'xl' },
+      { id: 2,  term: 'Sodium Hydroxide',  answer: 'base',    hint: 'rgba(222,200,255,0.35)', size: 'xl' },
+      { id: 3,  term: 'Water',             answer: 'neutral', hint: 'rgba(191,219,254,0.30)', size: 'sm' },
+      { id: 4,  term: 'Sulfuric Acid',     answer: 'acid',    hint: 'rgba(254,206,209,0.38)', size: 'lg' },
+      { id: 5,  term: 'Ammonia',           answer: 'base',    hint: 'rgba(222,200,255,0.30)', size: 'md' },
+      { id: 6,  term: 'Sodium Chloride',   answer: 'neutral', hint: 'rgba(191,219,254,0.28)', size: 'lg' },
+      { id: 7,  term: 'Vinegar',           answer: 'acid',    hint: 'rgba(254,206,209,0.35)', size: 'md' },
+      { id: 8,  term: 'Calcium Hydroxide', answer: 'base',    hint: 'rgba(222,200,255,0.40)', size: 'xl' },
+      { id: 9,  term: 'Baking Soda',       answer: 'base',    hint: 'rgba(222,200,255,0.28)', size: 'md' },
+      { id: 10, term: 'Citric Acid',       answer: 'acid',    hint: 'rgba(254,206,209,0.32)', size: 'lg' },
+    ],
+    zones: [
+      { id: 'acid',    label: 'Acid',    chipColor: 'rgba(254,206,209,0.5)', chipText: '#513134' },
+      { id: 'base',    label: 'Base',    chipColor: 'rgba(222,200,255,0.5)', chipText: '#3c2c58' },
+      { id: 'neutral', label: 'Neutral', chipColor: 'rgba(191,219,254,0.5)', chipText: '#1e3a8a' },
+    ],
+  },
+}
+
+export const SUBJECT_LIST = ['biology', 'physics', 'chemistry']

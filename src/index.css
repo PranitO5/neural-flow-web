@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg:               #fffbff;
+  --surface-low:      #fef9ea;
+  --surface:          #f8f4e3;
+  --surface-high:     #f2eedd;
+  --surface-highest:  #ece8d6;
+  --on-surface:       #39382f;
+  --on-surface-muted: #66655a;
+  --primary:          #306f5c;
+  --primary-dim:      #226350;
+  --primary-container:#a9ead3;
+  --secondary-container: #feced1;
+  --tertiary-container:  #dec8ff;
+  --error:            #c0262d;
+  --outline-variant:  #bcb9ac;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: var(--on-surface);
+  -webkit-font-smoothing: antialiased;
+  /* Stitch radial dot grid */
+  background-color: var(--bg);
+  background-image: radial-gradient(var(--surface-highest) 0.8px, transparent 0.8px);
+  background-size: 24px 24px;
+}
+
+/* Stitch glassmorphism utility */
+.specimen-blur {
+  background: rgba(255, 251, 255, 0.82);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
